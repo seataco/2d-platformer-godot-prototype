@@ -1,0 +1,26 @@
+# Godot
+.import/
+.godot/
+.mono/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Android debug keystore
+export/android/debug.keystore
+
+# Misc
+*.tmp
+*.translation
+*.po~
+
+# Build/output
+bin/
+export/*
+!export/presets.cfg
